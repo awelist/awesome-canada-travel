@@ -46,6 +46,7 @@
 - [AllTrails](https://www.alltrails.com/canada) – Hiking and biking trail maps.
 - [XE Currency](https://www.xe.com/) – Currency conversion for travelers.
 - [WeatherCAN](https://weather.gc.ca/) – Official Environment Canada weather forecasts.
+- [Toronto Traffic and Transit Map](https://canaone.ca/en/toronto/probki/) – Live roads, subway, buses, GO trains and Pearson security waits on one map, with a trip planner.
 
 ## 📚 Travel Guides & Blogs
 
