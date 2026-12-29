@@ -1,4 +1,24 @@
-# Awesome Canada Travel [![Awesome Travel](https://srv-cdn.himpfen.io/badges/awesome-travel/awesometravel-flat.svg)](https://github.com/brandonhimpfen/awesome-travel)
+# Awesome Canada Travel
+
+
+
+[![Awesome Travel](https://srv-cdn.himpfen.io/badges/awesome-travel/awesometravel-flat.svg)](https://github.com/brandonhimpfen/awesome-travel)
+
+## Table of Contents
+
+- [🇨🇦 General Travel Information](#general-travel-information)
+- [🧳 Solo Traveler Resources](#solo-traveler-resources)
+- [🌎 Digital Nomads in Canada](#digital-nomads-in-canada)
+- [🏘️ Accommodation & Co-Living](#accommodation-co-living)
+- [🚆 Transportation](#transportation)
+- [🏞️ Notable Places to Visit](#notable-places-to-visit)
+- [🛠️ Tools & Apps](#tools-apps)
+- [📚 Travel Guides & Blogs](#travel-guides-blogs)
+- [💬 Online Communities](#online-communities)
+- [✅ Checklists & Resources](#checklists-resources)
+- [🧭 Regional Awesome Lists (coming soon)](#regional-awesome-lists-coming-soon)
+- [📝 Contributing](#contributing)
+- [📜 License](#license)
 
 > A curated list of **resources, apps, communities, guides, and tools** for traveling in Canada — especially helpful for **solo travelers**, **digital nomads**, and **independent explorers**.
 
