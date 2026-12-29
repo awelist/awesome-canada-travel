@@ -2,10 +2,9 @@ doc "Awesome Canada Travel" {
   badges []
   | [![Awesome Travel](https://srv-cdn.himpfen.io/badges/awesome-travel/awesometravel-flat.svg)](https://github.com/brandonhimpfen/awesome-travel)
 
-  toc = auto
-
   | > A curated list of **resources, apps, communities, guides, and tools** for traveling in Canada — especially helpful for **solo travelers**, **digital nomads**, and **independent explorers**.
 
+toc = auto
   section "🇨🇦 General Travel Information" {
     | - [Destination Canada](https://www.destinationcanada.com/) – The official tourism marketing agency for Canada.
     | - [Travel.gc.ca](https://travel.gc.ca/) – Canadian government travel information and advisories.
