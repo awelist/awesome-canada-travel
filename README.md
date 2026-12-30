@@ -2,7 +2,7 @@
 
 
 
-[![Awesome Travel](https://srv-cdn.himpfen.io/badges/awesome-travel/awesometravel-flat.svg)](https://github.com/brandonhimpfen/awesome-travel)
+[![Awesome Travel](https://srv-cdn.himpfen.io/badges/awesome-travel/awesometravel-flat.svg)](https://github.com/awelist/awesome-travel)
 
 > A curated list of **resources, apps, communities, guides, and tools** for traveling in Canada — especially helpful for **solo travelers**, **digital nomads**, and **independent explorers**.
 
